@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>User Profile Card Generator</h1>
+
+<form id="profileForm">
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Name"
+        required
+    >
+
+    <br><br>
+
+    <textarea
+        id="bio"
+        placeholder="Enter Bio"
+        required
+    ></textarea>
+
+    <br><br>
+
+    <input
+        type="url"
+        id="imageUrl"
+        placeholder="Enter Image URL"
+        required
+    >
+
+    <br><br>
+
+    <button type="submit">
+        Generate Profile
+    </button>
+
+</form>
+
+<div id="profileCard"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
